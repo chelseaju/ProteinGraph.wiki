@@ -7,8 +7,8 @@ Convert the protein 3D structure into graph
 Protein graphs are constructed based on the 3D structures. Each vertex denotes an amino acid, and each edge is labeled with the discredited distance between two amino acids. The location of an amino acid is represented by the 3D coordinates of its alpha carbon. Alpha carbon refers to the first carbon atom that attaches to a functional group.
 
 ### Data Input:
-protein and family mapping information: ex pdb_pfam_mapping.txt
-edge information: define the edge label for different ranges of distance, ex edge_info.txt
+* protein and family mapping information: ex pdb_pfam_mapping.txt
+* edge information: define the edge label for different ranges of distance, ex edge_info.txt
 
 ### Execution:
 * python 01_pfam_profile.py -i pdb_pfam_mapping.txt -o pfam_data_summary
